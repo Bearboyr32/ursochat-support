@@ -4,29 +4,69 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>UrsoChat Mobile — Privacy Policy</title>
+  <meta name="description" content="Privacy Policy for UrsoChat Mobile on iOS and iPadOS (com.ursochat.mobile). Zero cloud accounts and zero developer tracking." />
+  <meta property="og:title" content="UrsoChat Mobile — Privacy Policy" />
+  <meta property="og:description" content="Zero cloud accounts, zero ads, and zero developer tracking for UrsoChat Mobile on iPhone &amp; iPad." />
+  <meta property="og:image" content="https://bearboyr32.github.io/ursochat-support/assets/ursochat-hero-banner.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/png" href="./assets/ursochat-icon.png" />
+  <link rel="apple-touch-icon" href="./assets/ursochat-icon.png" />
   <style>
     :root {
       --bg: #f2ead9; --surface: #f9f4e8; --ink: #221a12; --muted: #5d5245;
-      --pine: #246b50; --border: rgba(34,26,18,0.14);
+      --pine: #246b50; --pine-soft: rgba(36,107,80,0.12); --border: rgba(34,26,18,0.12);
+      --nav-bg: rgba(249,244,232,0.82);
     }
     @media (prefers-color-scheme: dark) {
       :root {
-        --bg: #1b201d; --surface: #252c28; --ink: #f2ecdf; --muted: #bbc2bd;
-        --pine: #4aa97d; --border: rgba(255,255,255,0.13);
+        --bg: #131916; --surface: #1c2420; --ink: #f3ede0; --muted: #b6c0ba;
+        --pine: #4aa97d; --pine-soft: rgba(74,169,125,0.16); --border: rgba(255,255,255,0.11);
+        --nav-bg: rgba(23,30,26,0.84);
       }
     }
     * { box-sizing: border-box; }
     body {
-      margin: 0; padding: 32px 18px 56px; background: var(--bg); color: var(--ink);
+      margin: 0; padding: 0 0 64px; background: var(--bg); color: var(--ink);
       font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
       line-height: 1.65;
     }
-    main { max-width: 760px; margin: 0 auto; }
+    header.site-header {
+      position: sticky; top: 0; z-index: 20;
+      background: var(--nav-bg); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      max-width: 820px; margin: 0 auto; padding: 14px 20px;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+    }
+    .brand {
+      display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink);
+    }
+    .brand img {
+      width: 40px; height: 40px; border-radius: 10px; display: block;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.22);
+    }
+    .brand-text strong { display: block; font-size: 1.05rem; letter-spacing: -0.01em; line-height: 1.15; }
+    .brand-text span { display: block; font-size: 0.78rem; color: var(--muted); }
+    nav { display: flex; gap: 8px; flex-wrap: wrap; }
+    nav a {
+      text-decoration: none; font-size: 0.88rem; font-weight: 600;
+      padding: 7px 14px; border-radius: 999px; color: var(--muted);
+      border: 1px solid transparent;
+    }
+    nav a:hover { color: var(--ink); background: var(--pine-soft); }
+    nav a.active { color: var(--pine); background: var(--pine-soft); border-color: rgba(74,169,125,0.28); }
+    main { max-width: 820px; margin: 26px auto 0; padding: 0 20px; }
+    .hero-strip {
+      border-radius: 22px; overflow: hidden; border: 1px solid var(--border);
+      box-shadow: 0 14px 36px rgba(0,0,0,0.18); margin-bottom: 18px; background: #111a16;
+    }
+    .hero-strip img { width: 100%; height: auto; display: block; }
     .card {
       background: var(--surface); border: 1px solid var(--border);
       border-radius: 18px; padding: 24px 26px; margin-bottom: 16px;
     }
-    h1 { margin: 0 0 8px; font-size: 1.9rem; letter-spacing: -0.02em; }
+    h1 { margin: 0 0 8px; font-size: 1.85rem; letter-spacing: -0.02em; }
     h2 { margin: 0 0 10px; font-size: 1.15rem; color: var(--pine); }
     p, li { color: var(--muted); }
     ul, ol { padding-left: 20px; margin: 8px 0 0; }
@@ -40,7 +80,28 @@
   </style>
 </head>
 <body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./">
+        <img src="./assets/ursochat-icon.png" alt="UrsoChat Mobile icon" />
+        <span class="brand-text">
+          <strong>UrsoChat Mobile</strong>
+          <span>iOS &amp; iPadOS · Privacy Policy</span>
+        </span>
+      </a>
+      <nav aria-label="Primary">
+        <a href="./">Overview</a>
+        <a href="./support.html">Setup &amp; Support</a>
+        <a class="active" href="./privacy.html">Privacy Policy</a>
+      </nav>
+    </div>
+  </header>
+
   <main>
+    <div class="hero-strip">
+      <img src="./assets/ursochat-hero-banner.png" alt="UrsoChat Mobile header banner" />
+    </div>
+
     <div class="card">
       <h1>UrsoChat Privacy Policy</h1>
       <p class="meta"><strong>Effective Date:</strong> December 29, 2026<br />
