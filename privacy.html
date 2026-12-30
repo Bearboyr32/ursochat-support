@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UrsoChat Mobile — Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #f2ead9; --surface: #f9f4e8; --ink: #221a12; --muted: #5d5245;
+      --pine: #246b50; --border: rgba(34,26,18,0.14);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1b201d; --surface: #252c28; --ink: #f2ecdf; --muted: #bbc2bd;
+        --pine: #4aa97d; --border: rgba(255,255,255,0.13);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 32px 18px 56px; background: var(--bg); color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+    }
+    main { max-width: 760px; margin: 0 auto; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 18px; padding: 24px 26px; margin-bottom: 16px;
+    }
+    h1 { margin: 0 0 8px; font-size: 1.9rem; letter-spacing: -0.02em; }
+    h2 { margin: 0 0 10px; font-size: 1.15rem; color: var(--pine); }
+    p, li { color: var(--muted); }
+    ul, ol { padding-left: 20px; margin: 8px 0 0; }
+    li { margin-bottom: 6px; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.88em;
+      background: rgba(128,128,128,0.14); padding: 2px 6px; border-radius: 6px;
+    }
+    a { color: var(--pine); font-weight: 600; }
+    .meta { font-size: 0.9rem; color: var(--muted); margin: 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="card">
+      <h1>UrsoChat Privacy Policy</h1>
+      <p class="meta"><strong>Effective Date:</strong> December 29, 2026<br />
+      <strong>Applies to:</strong> UrsoChat Mobile for iOS &amp; iPadOS (<code>com.ursochat.mobile</code>)</p>
+    </div>
+
+    <div class="card">
+      <h2>1. Local-First, Zero Developer Tracking</h2>
+      <p>UrsoChat is a private, bring-your-own-host AI companion for iPhone and iPad. <strong>The developers of UrsoChat do not operate cloud servers that collect, store, sell, or log your conversations, photos, files, or personal data.</strong></p>
+      <ul>
+        <li>No UrsoChat accounts or sign-in required.</li>
+        <li>No advertising SDKs, third-party analytics, or cross-app tracking.</li>
+        <li>No telemetry or usage profiling sent to UrsoChat developers.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>2. On-Device Storage &amp; Security</h2>
+      <ul>
+        <li><strong>iOS Keychain:</strong> Paired host URLs and device session tokens are stored exclusively in the encrypted iOS Keychain (<code>kSecAttrAccessibleAfterFirstUnlockThisDeviceOnly</code>) and are never uploaded to developer servers.</li>
+        <li><strong>Ephemeral Networking:</strong> REST and SSE sessions use ephemeral <code>URLSession</code> configurations with persistent cookies and disk caching disabled.</li>
+        <li><strong>Local Preferences:</strong> Only your UI theme preference (Birch Beige or Warm Dusk) is saved locally in <code>UserDefaults</code>.</li>
+        <li><strong>Offline Demo Preview:</strong> Built-in demo sessions stay 100% on-device with zero network transmission.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>3. iOS Permissions &amp; Why They Are Used</h2>
+      <ul>
+        <li><strong>Camera (Optional):</strong> Used strictly on-device to scan the rotating pairing QR code shown on your paired host. No camera frames are recorded, stored, or uploaded. Manual URL + PIN pairing is always available.</li>
+        <li><strong>Local Network (Optional):</strong> Used to communicate over your home Wi-Fi or private Tailscale network with your own host.</li>
+        <li><strong>Photos &amp; Files (Optional):</strong> Uses Apple's privacy-preserving system <code>PhotosPicker</code> and Files picker so the app only accesses specific items you explicitly choose to attach to a prompt.</li>
+        <li><strong>Audio Playback (Optional):</strong> Used strictly for local on-device iOS speech synthesis (<code>AVSpeechSynthesizer</code>) when you tap Read Aloud on a message.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>4. Data Routing &amp; Third-Party AI Providers</h2>
+      <p>Because UrsoChat connects directly to a host computer you own and control, where prompts and attachments travel depends on how <strong>you</strong> configure your host (explicitly confirmed in the Host Trust dialog before pairing):</p>
+      <ol>
+        <li><strong>Home Wi-Fi &amp; Local Models (MLX, Ollama, LM Studio, llama.cpp, vLLM, Ursabot):</strong> Traffic stays on your own hardware and local network.</li>
+        <li><strong>Tailscale WireGuard (<code>*.ts.net</code>):</strong> Traffic between your iPhone/iPad and host is end-to-end encrypted inside your private Tailnet.</li>
+        <li><strong>Optional Cloudflare Quick Tunnel (<code>*.trycloudflare.com</code>):</strong> TLS-encrypted HTTPS traffic is relayed through Cloudflare's edge network to your host. See <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare's Privacy Policy</a>.</li>
+        <li><strong>Optional Third-Party AI APIs:</strong> If you configure your host to forward prompts to an external AI provider (such as OpenAI, Anthropic, Google Gemini, or DeepSeek), your host sends requests under that provider's own privacy policy.</li>
+      </ol>
+    </div>
+
+    <div class="card">
+      <h2>5. Data Retention &amp; Deletion</h2>
+      <p>Delete individual chats, tap <strong>Settings &rarr; Unpair This Device</strong> (revoking the device token and clearing it from iOS Keychain), remove any saved host, or uninstall UrsoChat at any time to remove all local app data.</p>
+    </div>
+
+    <div class="card">
+      <h2>6. Contact &amp; Support</h2>
+      <p>For privacy questions or support, visit the <a href="./support.html">UrsoChat Mobile Setup &amp; Support Guide</a>.</p>
+    </div>
+  </main>
+</body>
+</html>
