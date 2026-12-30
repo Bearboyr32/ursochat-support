@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UrsoChat Mobile — Privacy &amp; Support</title>
+  <style>
+    :root {
+      --bg: #f2ead9; --surface: #f9f4e8; --ink: #221a12; --muted: #5d5245;
+      --pine: #246b50; --border: rgba(34,26,18,0.14);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1b201d; --surface: #252c28; --ink: #f2ecdf; --muted: #bbc2bd;
+        --pine: #4aa97d; --border: rgba(255,255,255,0.13);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 40px 20px; background: var(--bg); color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+    }
+    main { max-width: 720px; margin: 0 auto; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 20px; padding: 28px; margin-bottom: 18px;
+    }
+    h1 { margin: 0 0 8px; font-size: 2rem; letter-spacing: -0.02em; }
+    p { color: var(--muted); margin: 0 0 18px; }
+    .links { display: flex; flex-wrap: wrap; gap: 12px; }
+    a.btn {
+      display: inline-block; padding: 11px 18px; border-radius: 12px;
+      text-decoration: none; font-weight: 600; font-size: 0.95rem;
+      background: var(--pine); color: #fff;
+    }
+    a.btn.secondary {
+      background: transparent; color: var(--pine); border: 1px solid var(--pine);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="card">
+      <h1>UrsoChat for iOS &amp; iPadOS</h1>
+      <p>Private, zero-login local AI companion for iPhone and iPad. Zero cloud accounts, zero ads, and zero developer tracking.</p>
+      <div class="links">
+        <a class="btn" href="./support.html">Setup &amp; Support</a>
+        <a class="btn secondary" href="./privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
