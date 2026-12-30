@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UrsoChat Mobile — Setup &amp; Support</title>
+  <style>
+    :root {
+      --bg: #f2ead9; --surface: #f9f4e8; --ink: #221a12; --muted: #5d5245;
+      --pine: #246b50; --border: rgba(34,26,18,0.14);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1b201d; --surface: #252c28; --ink: #f2ecdf; --muted: #bbc2bd;
+        --pine: #4aa97d; --border: rgba(255,255,255,0.13);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 32px 18px 56px; background: var(--bg); color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+    }
+    main { max-width: 760px; margin: 0 auto; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 18px; padding: 24px 26px; margin-bottom: 16px;
+    }
+    h1 { margin: 0 0 8px; font-size: 1.9rem; letter-spacing: -0.02em; }
+    h2 { margin: 0 0 10px; font-size: 1.15rem; color: var(--pine); }
+    p, li { color: var(--muted); }
+    ul, ol { padding-left: 20px; margin: 8px 0 0; }
+    li { margin-bottom: 6px; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.88em;
+      background: rgba(128,128,128,0.14); padding: 2px 6px; border-radius: 6px;
+    }
+    a { color: var(--pine); font-weight: 600; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="card">
+      <h1>UrsoChat Mobile Setup &amp; Support</h1>
+      <p>Private, local-first AI companion for <strong>iPhone &amp; iPad</strong> (iOS &amp; iPadOS 16+).</p>
+    </div>
+
+    <div class="card">
+      <h2>1. Try Offline Demo Preview</h2>
+      <p>Tap <strong>Try Offline Demo Preview</strong> on the welcome screen to explore conversations, simulated token streaming, collapsible <code>&lt;think&gt;</code> reasoning cards, Markdown &amp; code blocks, Birch Beige &amp; Warm Dusk themes, workspace file browsing, persistent memory, and settings 100% offline — no account or host computer required.</p>
+    </div>
+
+    <div class="card">
+      <h2>2. Pair Your Host Computer</h2>
+      <ol>
+        <li>Enable <strong>Stream UrsoChat Remotely</strong> in your UrsoChat host's <strong>Settings &rarr; Remote &amp; Apps</strong>.</li>
+        <li>Choose <strong>Home Wi-Fi</strong> (local network), <strong>Tailscale</strong> (<code>*.ts.net</code> encrypted WireGuard mesh), or <strong>Cloudflare HTTPS Tunnel</strong> (<code>*.trycloudflare.com</code>).</li>
+        <li>On your iPhone or iPad, tap <strong>Scan Pairing QR Code</strong> (or expand <strong>Manual Pairing</strong> to enter the URL and 8-character PIN).</li>
+        <li>Review and confirm the <strong>Host Trust &amp; Data-Routing</strong> confirmation sheet.</li>
+      </ol>
+    </div>
+
+    <div class="card">
+      <h2>3. iOS &amp; iPadOS Troubleshooting</h2>
+      <ul>
+        <li><strong>Can't reach host on Home Wi-Fi:</strong> Confirm both devices are on the same private Wi-Fi network, verify <strong>iOS Settings &rarr; Privacy &amp; Security &rarr; Local Network &rarr; UrsoChat</strong> is enabled, and check your host firewall settings.</li>
+        <li><strong>Tailscale connection fails:</strong> Ensure the Tailscale VPN is active on both your iPhone/iPad and host, and scan the fresh <code>*.ts.net</code> MagicDNS QR code.</li>
+        <li><strong>Pairing code expired:</strong> Pairing codes automatically rotate every 15 minutes and after each use. Refresh the QR code on your host and scan again.</li>
+        <li><strong>Camera access disabled:</strong> Re-enable Camera in <strong>iOS Settings &rarr; UrsoChat</strong>, or tap <strong>Manual Pairing</strong> to connect without the camera.</li>
+        <li><strong>Revoking a device:</strong> Tap <strong>Settings &rarr; Unpair This Device</strong> in UrsoChat on iPhone/iPad, or revoke the device immediately on your host.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>4. Privacy &amp; Bug Reports</h2>
+      <p>Read our <a href="./privacy.html">Privacy Policy</a>. Need help or want to report a bug? Open an issue on our <a href="https://github.com/Bearboyr32/ursochat-support/issues" rel="noopener">Support Issue Tracker</a>.</p>
+    </div>
+  </main>
+</body>
+</html>
